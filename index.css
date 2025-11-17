@@ -1,0 +1,170 @@
+*{
+    margin: 0;
+}
+#header{
+    height: 20vh;
+    width: 100%;
+ 
+  
+}
+#info-saya{
+    background-color: orange;
+    width: 80%;
+    height: 15vh;
+    margin: auto;
+    display: flex;
+}
+#menu{
+    width: 80%;
+    height: 5vh;
+    background-color: black;
+    margin: auto;
+    display: flex;
+}
+#gbr-saya{
+    width: 15vh;
+    height: 15vh;
+    background-color: white;
+    border-radius: 100%;
+}
+#nama-saya{
+    width: 85vh;
+    height: 15vh;
+    background-color: white;
+  
+}
+.setnama{
+    text-align: center;
+
+}
+#container{
+    width: 80%;
+    height: 80vh;
+    background-color: rgb(46, 46, 221);
+    margin: auto;
+}
+.dfmenu{
+    width: 20%;
+    height: 5vh;
+    background-color: rgb(69, 228, 240);
+    cursor: pointer;
+
+}
+.dfmenu:hover{
+    background-color: rgb(4, 122, 143);
+}
+.tiga-isi{
+    width: 100%;
+    height: 80vh;
+    background-color: rgb(3, 3, 124);
+    margin-top: 5px;
+    
+}
+#ttsy{
+    display: none;
+}
+#vsy{
+    display: none;
+}
+#satu{
+    width: 100%;
+    height: 5vh;
+   
+}
+#saya{
+    width: 20%;
+    height: 5vh;
+    background-color: skyblue;
+    margin: auto;
+    
+}
+#hrf{
+    text-align: center;
+}
+#dua{
+    width: 100%;
+    height: 85vh;
+    
+    display: flex;
+    padding-top: 20px;
+    justify-content: space-evenly;
+}
+#ft{
+    width: 20%;
+    height: 30%;
+    background-color: rgb(236, 10, 142);
+    
+    border-radius: 30px;
+}
+#is{
+    width: 60%;
+    height: 70vh;
+    background-color: rgb(236, 10, 142);
+    
+}
+#latar{
+    width: 50%;
+    height: 65%;
+    background-color: rgb(32, 39, 104);
+    margin: auto;
+ 
+}
+#tulis{
+    color: white;
+    text-align: center;
+    background-color: rgb(85, 95, 245);
+}
+#nem{
+    width: 70%;
+    height: 50px;
+    margin-left: 15%;
+}
+#passs{
+    width: 70%;
+    height: 50px;
+    margin-left: 15%;
+}
+#okehh{
+    width: 100px;
+    height: 50px;
+    margin-left: 15%;
+}
+#vidkok{
+    width: 100%;
+    height: 80vh;
+    display: none;
+}
+#gambarbos{
+    width: 150px;
+    height: 150px;
+    background-color: aliceblue;
+    margin: auto;
+}
+#acu{
+     width: 100%;
+    height: 100%;
+}
+#userbos{
+     width: 150px;
+    height: 150px;
+}
+#raul{
+    width: 15vh;
+    height: 15vh;
+    
+    border-radius: 100%;
+}
+.masbro{
+    width: 50%;
+    height: 80vh;
+    background-color: rgb(42, 185, 241);
+    
+}
+#bungkuscuy{
+    display: flex;
+    
+
+}
+#duaa{
+    margin-left: 25px;
+}
